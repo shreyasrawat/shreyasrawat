@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="240" viewBox="0 0 800 240" role="img" aria-label="Shreyas Rawat: robotics, autonomy and apps">
+  <style>
+    .name { font: 400 62px Georgia, 'Times New Roman', serif; fill: #f2efe8; letter-spacing: 1px; }
+    .sub  { font: 400 15px 'Segoe UI', Helvetica, Arial, sans-serif; fill: #9a9ea6; letter-spacing: 4px; }
+    .rise { animation: rise 1.2s cubic-bezier(.2,.7,.2,1) both; }
+    .late { animation-delay: .5s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
+  </style>
+  <rect width="800" height="240" rx="14" fill="#111418"/>
+  <g text-anchor="middle">
+    <text class="name rise" x="400" y="112">Shreyas Rawat</text>
+    <text class="sub rise late" x="400" y="148">ROBOTICS · AUTONOMY · APPS</text>
+  </g>
+  <path d="M200 190 C 270 164, 330 164, 400 184 S 530 210, 600 180" fill="none" stroke="#e8a33d" stroke-width="2" stroke-linecap="round" pathLength="1" stroke-dasharray="1 1" stroke-dashoffset="1">
+    <animate attributeName="stroke-dashoffset" from="1" to="0" begin="1s" dur="2.4s" calcMode="spline" keyTimes="0;1" keySplines=".45 0 .25 1" fill="freeze"/>
+  </path>
+  <circle r="4.5" fill="#e8a33d" opacity="0">
+    <set attributeName="opacity" to="1" begin="1s"/>
+    <animateMotion begin="1s" dur="2.4s" calcMode="spline" keyPoints="0;1" keyTimes="0;1" keySplines=".45 0 .25 1" fill="freeze" path="M200 190 C 270 164, 330 164, 400 184 S 530 210, 600 180"/>
+  </circle>
+</svg>
